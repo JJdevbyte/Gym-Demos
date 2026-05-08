@@ -1,11 +1,11 @@
 'use client';
 
 import React, { useRef, useEffect } from 'react';
-import { motion, useScroll, useMotionValueEvent, useTransform } from 'framer-motion';
+import { motion, useScroll, useMotionValueEvent, useTransform, Variants } from 'framer-motion';
 import { Dumbbell, Timer, Flame, Activity, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 // --- Reusable Animation Variants ---
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40, filter: 'blur(10px)' },
   visible: { 
     opacity: 1, 
@@ -15,7 +15,7 @@ const fadeInUp = {
   }
 };
 
-const staggerContainer = {
+const staggerContainer: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
